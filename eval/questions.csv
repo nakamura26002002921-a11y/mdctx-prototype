@@ -1,0 +1,7 @@
+qid,category,question,answerable,gold_answer,gold_sources
+q01,条件の採用理由,,yes,,
+q02,類似仮説の有無,,yes,,
+q03,関連論文,,yes,,
+q04,結果と仮説の関係,,yes,,
+q05,人間の発言とAIの解釈,,yes,,
+q06,回答不能,,no,記録にない,

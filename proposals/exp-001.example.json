@@ -1,0 +1,11 @@
+{
+  "id": "exp-001",
+  "hypothesis": "hyp-001",
+  "proposed_by": "agent:opencode/<model>",
+  "input_dir": "inputs/exp-001",
+  "inputs": ["md.mdp", "conf.gro", "topol.top"],
+  "commands": [
+    ["grompp", "-f", "md.mdp", "-c", "conf.gro", "-p", "topol.top", "-o", "md.tpr"],
+    ["mdrun", "-deffnm", "md"]
+  ]
+}
